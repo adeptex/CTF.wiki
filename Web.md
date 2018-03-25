@@ -1,3 +1,5 @@
+Fuzzing: https://raw.githubusercontent.com/adeptex/CTF/master/fuzz.txt
+
 ```
 xxx.com/param[]=a
 xxx.com/param=|perl
