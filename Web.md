@@ -7,3 +7,5 @@ xxx.com/param=../../../../../../etc/passwd
 xxx.com/param='"`#;--
 xxx.com/param=<script>alert(1)</script>
 ```
+
+* [CSRF](https://github.com/adeptex/CTF/blob/master/forum-for-all.md)
