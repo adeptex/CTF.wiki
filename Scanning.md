@@ -1,4 +1,4 @@
-Create targets.txt with target hosts/IPs
+Create `targets.txt` with target hosts/IPs
 
 
 ```bash
