@@ -14,3 +14,10 @@ xxx.com/page../index.py
 * [PHP Laravel .env](https://encrypted.google.com/search?q=DB_PASSWORD+filetype%3Aenv)
 * [NGINX file download](xxx.com/page../index.py)
 * [Hidden JavaScript Unicode](https://www.stefanjudis.com/blog/hidden-messages-in-javascript-property-names/)
+
+# SQL Injection
+* [Bypass WAF](http://raijee1337.blogspot.com.es/2015/05/union-based-sql-injection-waf-bypass.html)
+* [Obfuscate and Bypass](https://www.exploit-db.com/papers/17934/)
+* [Bypass comma filter](http://zoczus.blogspot.com.es/2013/03/sql-injection-without-comma-char.html)
+* [SQLite Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/SQL%20injection/SQLite%20Injection.md)
+* [Example 9: GBK charset](https://pentesterlab.com/exercises/web_for_pentester_II/course)
