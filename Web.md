@@ -16,6 +16,7 @@ xxx.com/page../index.py
 * [Hidden JavaScript Unicode](https://www.stefanjudis.com/blog/hidden-messages-in-javascript-property-names/)
 
 # SQL Injection
+* [Bypass WAF (OWASP)](https://www.owasp.org/index.php/SQL_Injection_Bypassing_WAF)
 * [Bypass WAF](http://raijee1337.blogspot.com.es/2015/05/union-based-sql-injection-waf-bypass.html)
 * [Obfuscate and Bypass](https://www.exploit-db.com/papers/17934/)
 * [Bypass comma filter](http://zoczus.blogspot.com.es/2013/03/sql-injection-without-comma-char.html)
