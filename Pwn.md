@@ -2,6 +2,18 @@
 * [ROP find libc base](https://github.com/Bretley/how2exploit_binary/tree/master/exercise-4)
 * [pwn tips (cn)](http://skysider.com/?p=223)
 
+# Heap Exploitation
+* [Forging Chunks](https://heap-exploitation.dhavalkapil.com/attacks/forging_chunks.html)
+```c
+struct forged_chunk {
+  size_t prev_size;
+  size_t size;
+  struct forged_chunk *fd;
+  struct forged_chunk *bck;
+  char buf[10];               // padding
+};
+```
+
 # Format Strings
 ```
 Write UNSIGNED INTEGER VALUE to OFFSET: %VALUEu%OFFSET$n --> %1234u%420$n
