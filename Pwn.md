@@ -3,7 +3,7 @@
 * [pwn tips (cn)](http://skysider.com/?p=223)
 
 # Heap Exploitation
-* [Forging Chunks](https://heap-exploitation.dhavalkapil.com/attacks/forging_chunks.html)
+## [Forging Chunks](https://heap-exploitation.dhavalkapil.com/attacks/forging_chunks.html)
 ```c
 struct forged_chunk {
   size_t prev_size;
@@ -13,6 +13,13 @@ struct forged_chunk {
   char buf[10];               // padding
 };
 ```
+## [House of Spirit](https://gbmaster.wordpress.com/2015/07/21/x86-exploitation-101-house-of-spirit-friendly-stack-overflow/)
+* The attacker can control a location of memory higher than the one he’s trying to change: the exact location depends on the fake size of the chunk we’re free-ing (see third point)
+* A stack overflow that allows to overwrite a variable containing a chunk address returned by a malloc() call
+* The aforementioned chunk is freed
+* Another chunk is allocated
+* The attacker can control the content of this last chunk
+
 
 # Format Strings
 ```
