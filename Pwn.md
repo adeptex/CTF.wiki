@@ -4,7 +4,7 @@
 
 # Heap Exploitation
 * [Breaking the heap (cn)](https://github.com/qazbnm456/ctf-course/blob/master/slides/w6/heap.md)
-* [Unsafe Unlink (kr)](https://www.lazenca.net/display/TEC/unsafe+unlink)
+* [Unsafe Unlink exploit flow (kr)](https://www.lazenca.net/display/TEC/unsafe+unlink#unsafeunlink-Exploitflow)
 
 ## [Forging Chunks](https://heap-exploitation.dhavalkapil.com/attacks/forging_chunks.html)
 ```c
