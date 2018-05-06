@@ -3,7 +3,8 @@
 * [pwn tips (cn)](http://skysider.com/?p=223)
 
 # Heap Exploitation
-* [Breaking the heap (CN)](https://github.com/qazbnm456/ctf-course/blob/master/slides/w6/heap.md)
+* [Breaking the heap (cn)](https://github.com/qazbnm456/ctf-course/blob/master/slides/w6/heap.md)
+* [Unsafe Unlink (kr)](https://www.lazenca.net/display/TEC/unsafe+unlink)
 
 ## [Forging Chunks](https://heap-exploitation.dhavalkapil.com/attacks/forging_chunks.html)
 ```c
