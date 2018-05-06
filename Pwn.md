@@ -7,12 +7,12 @@
 
 ## [Forging Chunks](https://heap-exploitation.dhavalkapil.com/attacks/forging_chunks.html)
 ```c
-struct forged_chunk {
+struct chunk {
   size_t prev_size;
   size_t size;
-  struct forged_chunk *fd;
-  struct forged_chunk *bck;
-  char buf[10];               // padding
+  struct chunk *fd;
+  struct chunk *bck;
+  char buf[0x10];
 };
 ```
 ## [House of Spirit](https://gbmaster.wordpress.com/2015/07/21/x86-exploitation-101-house-of-spirit-friendly-stack-overflow/)
