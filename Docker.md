@@ -7,3 +7,10 @@ apt-get update
 apt-get remove docker docker-engine docker.io
 apt-get install docker-ce
 ```
+
+# Delete all Docker images (cleaning)
+```bash
+#!/bin/bash
+docker stop $(docker ps -a -q)
+docker rm $(sudo docker ps -a -q)
+```
