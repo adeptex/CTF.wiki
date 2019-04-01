@@ -3,3 +3,7 @@ S3 Bucket format:
 
 API Gateway format: 
 `https://{rest_api_id}.execute-api.{rest_api_region}.amazonaws.com/{stage}/{resource}`
+
+# Serverless
+Deep Dive Into Lambda Layers and the Lambda Runtime API - AWS Online Tech Talks https://www.youtube.com/watch?v=gCQHulp3aVo
+
