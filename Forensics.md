@@ -13,3 +13,6 @@ vol.py -f /tmp/ch2.dmp --profile=Win7SP1x86 hivelist
 
 vol.py -f /tmp/ch2.dmp --profile=Win7SP1x86 hashdump -y 0x8b21c008 -s 0x9aad6148 > /tmp/hashes.txt
 ```
+
+# USB
+https://bitvijays.github.io/LFC-Forensics.html
