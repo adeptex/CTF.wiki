@@ -1,7 +1,9 @@
 # Android
 ## Install / Uninstall APK
+```
 adb install app-universal-debug.apk
 adb uninstall com.app.name
+```
 
 ## Process Memory Dump
 https://dzone.com/articles/how-to-capture-heap-dump-from-android-app
