@@ -1,8 +1,46 @@
 # Android
+## Enable USB Debugging
+https://www.xda-developers.com/quickly-install-adb/
+
+First, you’ll need to enable the secret Developer Options. Skip this step if you already enabled Developer Options.
+1. Open Settings
+2. Scroll down to System (skip to step 3 on pre-Android Oreo devices)
+3. Select About phone
+4. Tap Build number 7 times in quick succession (some phones will bury this under Software info)
+5. You will see a message appear that says Developer Options are enabled
+6. Now go back and you’ll see Developer Options listed
+
+With that out of the way, we can enable USB debugging.
+1. Open Settings
+2. Go to System > Developer options or just Developer options
+3. Scroll until you find USB debugging
+4. Toggle the switch on
+
+
+## ADB devices "no permissions"
+```
+sudo adb kill-server
+sudo adb start-server
+adb devices
+```
+
+## Build a debug APK
+https://developer.android.com/studio/build/building-cmdline
+```
+gradlew assembleDebug
+```
+
 ## Install / Uninstall APK
 ```
 adb install app-universal-debug.apk
 adb uninstall com.app.name
+```
+
+## Inspect sqlite db
+https://medium.com/@margaretmz/how-to-access-private-data-on-android-a0841a11b487
+```
+adb pull /data/data/<your package-name>/databases/<db-name>
+sqlite3 <db-name>
 ```
 
 ## Process Memory Dump
