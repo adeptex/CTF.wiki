@@ -60,3 +60,11 @@ https://3xpl01tc0d3r.blogspot.com/2018/06/android-root-detection-bypass.html
 3. Build APK `apktool b folder_name`
 4. Sign APK `java -jar sign.jar android.apk` (https://github.com/appium/sign)
 5. Install APK `adb install android.apk`
+
+
+## Capture Bluetooth
+1. Go to Settings --> Developer options
+2. Enable Bluetooth HCI snoop log
+3. Perform Bluetooth actions
+4. `adb shell cat /etc/bluetooth/bt_stack.conf`
+5. `adb pull /sdcard/Android/data/btsnoop_hci.log`
