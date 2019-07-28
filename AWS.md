@@ -13,9 +13,12 @@ Hacking Serverless Runtimes: Profiling AWS Lambda Azure Functions & More https:/
 ```
 aws sts get-caller-identity
 aws iam get-user
+
 aws iam list-groups-for-user --user-name 
 aws iam list-attached-group-policies --group-name
 aws iam list-group-policies --group-name
 aws iam list-attached-user-policies --user-name
 aws iam list-user-policies --user-name
+
+aws iam get-policy --policy-arn
 ```
