@@ -8,3 +8,14 @@ API Gateway format:
 Deep Dive Into Lambda Layers and the Lambda Runtime API - AWS Online Tech Talks https://www.youtube.com/watch?v=gCQHulp3aVo
 
 Hacking Serverless Runtimes: Profiling AWS Lambda Azure Functions & More https://www.youtube.com/watch?v=GZBiz-0t5KA
+
+# Information Gathering
+```
+aws sts get-caller-identity
+aws iam get-user
+aws iam list-groups-for-user --user-name 
+aws iam list-attached-group-policies --group-name
+aws iam list-group-policies --group-name
+aws iam list-attached-user-policies --user-name
+aws iam list-user-policies --user-name
+```
