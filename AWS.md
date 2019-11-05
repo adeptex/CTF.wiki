@@ -1,7 +1,10 @@
-S3 Bucket format: 
-`[domain/bucket].s3.amazonaws.com`
+# AWS
 
-API Gateway format: 
+## S3
+- `[domain/bucket].s3.amazonaws.com`
+- `aws s3 ls --no-sign-request domain.tld`
+
+## API Gateway
 `https://{rest_api_id}.execute-api.{rest_api_region}.amazonaws.com/{stage}/{resource}`
 
 # Serverless
