@@ -14,3 +14,6 @@ apt-get install docker-ce
 docker stop $(docker ps -a -q)
 docker rm $(sudo docker ps -a -q)
 ```
+
+# PWNing Docker
+* https://speakerdeck.com/madhuakula/breaking-and-pwning-docker-containers-and-kubernetes-clusters-all-day-devops-2019
