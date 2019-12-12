@@ -1,1 +1,3 @@
-Welcome to the CTF wiki!
+Action | Command
+--- | ---
+TLS Weak Ciphers | `nmap -Pn -n -vvv --script ssl-enum-ciphers -p 443 -oA nmap.ssl -iL hosts.txt`
