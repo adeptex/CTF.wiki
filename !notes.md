@@ -1,3 +1,12 @@
+# Install Kali in Ubuntu
+```bash
+gpg --keyserver hkp://keys.gnupg.net --recv-key ED444FF07D8D0BF6
+gpg --fingerprint ED444FF07D8D0BF6
+wget -q -O - archive.kali.org/archive-key.asc | apt-key add
+apt update
+apt install kali-archive-keyring
+```
+
 # Audit TLS ciphers
 ```python
 #!/usr/bin/env python3
