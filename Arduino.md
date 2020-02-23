@@ -1,3 +1,17 @@
+# SRAM Memory
+```
++---------------+------------------+---------------------------------------------+-----------------+
+|               |                  |                                             |                 |
+|               |                  |                                             |                 |
+|    static     |                  |                                             |                 |
+|     data      |       heap       |                   free ram                  |      stack      |
+|               |                  |                                             |                 |
+|               |                  |                                             |                 |
+|               |                  |                                             |                 |
++---------------+------------------+---------------------------------------------+-----------------+
+       _end or __heap_start     __brkval                                         SP             RAMEND
+```
+
 # [Liquid Crystal Display](https://www.arduino.cc/en/Reference/LiquidCrystal)
 
 ![LCD Pins](https://www.arduino.cc/en/uploads/Tutorial/LCD_Base_bb_Fritz.png)
