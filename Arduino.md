@@ -12,6 +12,22 @@
        _end or __heap_start     __brkval                                         SP             RAMEND
 ```
 
+# [Internal Temperature Sensor](https://playground.arduino.cc/Main/InternalTemperatureSensor/)
+```c
+double internal_temperature() {
+  unsigned int wADC;
+  double t;
+  ADMUX = (_BV(REFS1) | _BV(REFS0) | _BV(MUX3));
+  ADCSRA |= _BV(ADEN);
+  delay(20);
+  ADCSRA |= _BV(ADSC);
+  while (bit_is_set(ADCSRA,ADSC));
+  wADC = ADCW;
+  t = (wADC - 324.31 ) / 1.22;
+  return t;  // Celsius
+}
+```
+
 # [Liquid Crystal Display](https://www.arduino.cc/en/Reference/LiquidCrystal)
 
 ![LCD Pins](https://www.arduino.cc/en/uploads/Tutorial/LCD_Base_bb_Fritz.png)
