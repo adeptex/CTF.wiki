@@ -27,7 +27,7 @@ adb devices
 ## Build a debug APK
 https://developer.android.com/studio/build/building-cmdline
 ```
-gradlew assembleDebug
+./gradlew assembleDebug
 ```
 
 ## Install / Uninstall APK
