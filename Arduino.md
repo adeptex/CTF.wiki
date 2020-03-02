@@ -55,3 +55,6 @@ void loop() {
 ![DHT11 Pins](https://www.ev3dm.com/wp-content/uploads/2018/02/Screen-Shot-2018-02-21-at-12.27.20-PM.png)
 
 ![DHT11 to Arduino](https://www.circuitbasics.com/wp-content/uploads/2015/10/Arduino-DHT11-Tutorial-3-Pin-DHT11-Wiring-Diagram.png)
+
+# pH BNC 
+![](https://ae01.alicdn.com/kf/HTB1IONSSpzqK1RjSZFCq6zbxVXa6/pH-Circuit-signal-converting-board-sensor-shield-module-for-arduino-SCM-data-collecting-water-quality-BNC.jpg_q50.jpg)
