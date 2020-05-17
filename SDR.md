@@ -1,11 +1,11 @@
 # SDR
 
-https://telegra.ph/Tulkit-dlya-vzloma-Wi-Fi-USB-adaptery-routery-antenny-i-drugie-instrumenty-hakera-05-17
+* [Тулкит для взлома Wi-Fi. USB адаптеры, роутеры, антенны и другие инструменты хакера.](https://telegra.ph/Tulkit-dlya-vzloma-Wi-Fi-USB-adaptery-routery-antenny-i-drugie-instrumenty-hakera-05-17)
 
 ## Physics
-[Фильм "Основы электричества" от TOYOTA 1987 год.](https://www.youtube.com/watch?v=TuRr3x01tm0)
-[Радиолюбитель TV](https://www.youtube.com/watch?v=t8Mp-9HtxrQ&list=PLleXqmo8pio3f8NuYKnJuWeM-27OBMKLM&index=1)
-[Waves (Physics intro)](https://www.youtube.com/playlist?list=PL-QzaGk0yxEuWrFyKFvOhhpuM4kd0IJD0)
+* [Фильм "Основы электричества" от TOYOTA 1987 год.](https://www.youtube.com/watch?v=TuRr3x01tm0)
+* [Радиолюбитель TV](https://www.youtube.com/watch?v=t8Mp-9HtxrQ&list=PLleXqmo8pio3f8NuYKnJuWeM-27OBMKLM&index=1)
+* [Waves (Physics intro)](https://www.youtube.com/playlist?list=PL-QzaGk0yxEuWrFyKFvOhhpuM4kd0IJD0)
 
 
 ## GPS Spoofing
