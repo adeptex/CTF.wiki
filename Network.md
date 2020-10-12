@@ -75,6 +75,13 @@ apt install libmemcached-tools
 memccat --servers 192.168.0.1 `memcdump --servers 192.168.0.1`
 ```
 
+## IPMI
+https://www.thomas-krenn.com/en/wiki/Security_Recommendations_for_Remote_Maintenance_Features_for_IPMI_Chips_with_ATEN-Software
+- http://ip-of-ipmi/save_config.bin
+- http://ip-of-ipmi/save_config
+- http://ip-of-ipmi/images/Snapshot.bmp
+
+Get users and their password hashes with `scanner/ipmi/ipmi_dumphashes`
 
 
 
