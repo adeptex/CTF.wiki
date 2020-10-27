@@ -29,8 +29,8 @@ socat TCP-LISTEN:2224,su=nobody,fork,reuseaddr TCP-CONNECT:127.0.0.1:2223
 
 ## Services
 ```
-nmap -T4 -p- -sV -sC -O -v -Pn -n --open --max-hostgroup 4 -oA nmap.tcp -iL hosts.txt
-nmap -T4 -p- -sU -sV -sC -O -v -Pn -n --open --max-hostgroup 4 -oA nmap.udp -iL hosts.txt
+db_nmap -T4 -p- -sV -sC -O -v -n --open --max-hostgroup 4 -oA nmap.tcp -iL hosts.txt
+db_nmap -T4 -p- -sU -sV -sC -v -n --open --max-hostgroup 4 -oA nmap.udp -iL hosts.txt
 ```
 
 ## SSL/TLS versions
