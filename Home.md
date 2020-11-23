@@ -4,3 +4,4 @@ TLS Weak Ciphers | `nmap -Pn -n -vvv --script ssl-enum-ciphers -p 443 -oA nmap.s
 Download Java 8 | https://www.java.com/en/download/manual.jsp
 Supervisord | https://serversforhackers.com/c/monitoring-processes-with-supervisord
 Web Server | `docker run -v /tmp/web:/usr/share/nginx/html/ -p 80:80 nginx`
+SSH tunnel | `ssh root@kali -R kaliPort:127.0.0.1:3389 -f -N` 
