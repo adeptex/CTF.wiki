@@ -32,7 +32,8 @@ https://developer.android.com/studio/build/building-cmdline
 
 ## Install / Uninstall APK
 ```
-adb install app-universal-debug.apk
+adb shell 'pm list packages -f' | egrep -i app
+adb install app-debug.apk
 adb uninstall com.app.name
 ```
 
