@@ -24,9 +24,15 @@ sudo adb start-server
 adb devices
 ```
 
+## Disable Certificate Validation
+- Add Burp config to WIFI proxy settings
+- Install Burp cert to device: http://burp/cert
+- Modify code to disable validation: https://stackoverflow.com/questions/25509296/trusting-all-certificates-with-okhttp
+
 ## Build a debug APK
 https://developer.android.com/studio/build/building-cmdline
-```
+```bash
+./gradlew tasks  # see what's available
 ./gradlew assembleDebug
 ```
 
