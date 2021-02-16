@@ -28,6 +28,7 @@ adb devices
 https://medium.com/inbughunters/basic-android-security-testing-lab-part-1-a2b87e667533
 - Add Burp config to WIFI proxy settings
 - Install Burp cert to device: http://burp/cert
+
 https://stackoverflow.com/questions/25509296/trusting-all-certificates-with-okhttp
 - Modify code to disable validation
 
