@@ -1,5 +1,13 @@
 # AWS
 
+## Account name
+- 302 if exists on `https://[account].signin.aws.amazon.com`
+
+## Metadata
+- `http://instance-data.eu-central-1.compute.internal/latest/meta-data/`
+- `http://169.254.169.254/latest/meta-data/`
+- `http://2852039166/latest/meta-data/`
+
 ## S3
 - `[domain/bucket].s3.amazonaws.com`
 - `aws s3 ls --no-sign-request domain.tld`
